@@ -1,6 +1,6 @@
 #include <iostream>
 // TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 int main() {
-    std::cout << "Practicas de 15" << std::endl;
+    std::cout << "Practicas de 5" << std::endl;
     return 0;
 }
